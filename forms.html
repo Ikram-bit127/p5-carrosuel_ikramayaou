@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulari de contacte</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <div class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-md-6 bg-white p-4 rounded shadow">
+        <h2 class="text-center mb-3">Formulari de contacte</h2>
+        <p class="text-center text-muted mb-4">Si tens cap dubte o consulta, omple el formulari i et respondrem aviat.</p>
+
+        <form action="https://formspree.io/f/mdkprynl" method="POST" class="was-validated">
+          <div class="mb-3">
+            <label for="nom" class="form-label">Nom i cognoms</label>
+            <input type="text" class="form-control" id="nom" name="nom" placeholder="Escriu el teu nom" required>
+            <div class="valid-feedback">Correcte.</div>
+            <div class="invalid-feedback">Aquest camp és obligatori.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="email" class="form-label">Correu electrònic</label>
+            <input type="email" class="form-control" id="email" name="email" placeholder="exemple@correu.com" required>
+            <div class="valid-feedback">Correcte.</div>
+            <div class="invalid-feedback">Introdueix un correu vàlid.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="tel" class="form-label">Telèfon</label>
+            <input type="tel" class="form-control" id="tel" name="tel" placeholder="123456789" required>
+            <div class="valid-feedback">Correcte.</div>
+            <div class="invalid-feedback">Introdueix el teu telèfon.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="missatge" class="form-label">Missatge</label>
+            <textarea class="form-control" id="missatge" name="missatge" rows="4" placeholder="Escriu el teu missatge aquí..." required></textarea>
+            <div class="valid-feedback">Correcte.</div>
+            <div class="invalid-feedback">Aquest camp és obligatori.</div>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100">Enviar</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-info text-white text-center p-3">
+    © 2025 Institut Barres i Ones
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
